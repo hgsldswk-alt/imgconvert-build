@@ -1,0 +1,10 @@
+"common.done" = "完成";
+"image.number" = "照片 %d";
+"extension.choose" = "選擇分享收件匣";
+"extension.setup" = "先開啟一次圖片格式轉換。接著在「在我的 iPhone」中的 App 檔案夾選 Share Inbox。";
+"extension.wrongFolder" = "請選擇圖片格式轉換建立的 Share Inbox 檔案夾。";
+"extension.importing" = "正在準備圖片…";
+"extension.ready" = "請開啟圖片格式轉換，繼續轉換已匯入的圖片。";
+"extension.partial" = "%d 個項目未能匯入。請開啟圖片格式轉換查看這一批。";
+"extension.failed" = "未能複製圖片，請重新選擇 Share Inbox。";
+"extension.limit" = "請一次分享 1–100 張圖片。";

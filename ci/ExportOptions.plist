@@ -1,0 +1,16 @@
+<plist version="1.0">
+<dict>
+    <key>method</key><string>app-store-connect</string>
+    <key>destination</key><string>upload</string>
+    <key>signingStyle</key><string>manual</string>
+    <key>signingCertificate</key><string>Apple Distribution</string>
+    <key>teamID</key><string>__TEAM_ID__</string>
+    <key>manageAppVersionAndBuildNumber</key><false/>
+    <key>uploadSymbols</key><true/>
+    <key>provisioningProfiles</key>
+    <dict>
+        <key>com.hgsldswk.imgconvert</key><string>ImgConvert AppStore</string>
+        <key>com.hgsldswk.imgconvert.share</key><string>ImgConvert Share AppStore</string>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,10 @@
+"common.done" = "完了";
+"image.number" = "画像 %d";
+"extension.choose" = "共有用の受信フォルダを選ぶ";
+"extension.setup" = "画像変換を一度開いてから、「このiPhone内」のアプリフォルダにあるShare Inboxを選んでください。";
+"extension.wrongFolder" = "画像変換が作成したShare Inboxフォルダを選んでください。";
+"extension.importing" = "画像を準備しています…";
+"extension.ready" = "画像変換を開いて、取り込んだ画像を変換してください。";
+"extension.partial" = "%d件を取り込めませんでした。画像変換を開いて確認してください。";
+"extension.failed" = "画像をコピーできません。Share Inboxを選び直してください。";
+"extension.limit" = "一度に1〜100枚の画像を共有してください。";

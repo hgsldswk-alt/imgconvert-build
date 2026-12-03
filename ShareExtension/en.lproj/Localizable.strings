@@ -1,0 +1,10 @@
+"common.done" = "Done";
+"image.number" = "Image %d";
+"extension.choose" = "Choose Share Inbox";
+"extension.setup" = "Open Image Converter once. Then choose Share Inbox under Image Converter in On My iPhone.";
+"extension.wrongFolder" = "Select the Share Inbox folder created by Image Converter.";
+"extension.importing" = "Preparing images…";
+"extension.ready" = "Open Image Converter to convert the imported images.";
+"extension.partial" = "%d items could not be imported. Open Image Converter to review the batch.";
+"extension.failed" = "The images could not be copied. Select Share Inbox again.";
+"extension.limit" = "Share 1–100 images at a time.";
